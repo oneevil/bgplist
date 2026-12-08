@@ -199,7 +199,6 @@ route 189.247.212.0/24 reject;
 route 189.247.214.0/24 reject;
 route 189.247.216.0/24 reject;
 route 189.247.220.0/24 reject;
-route 190.2.175.0/24 reject;
 route 190.94.188.0/24 reject;
 route 190.98.153.0/24 reject;
 route 190.98.160.0/23 reject;
