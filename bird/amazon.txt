@@ -1504,7 +1504,6 @@ route 104.255.59.86/31 reject;
 route 104.255.59.88/32 reject;
 route 104.255.59.91/32 reject;
 route 104.255.61.0/31 reject;
-route 107.176.0.0/15 reject;
 route 107.20.0.0/14 reject;
 route 108.128.0.0/13 reject;
 route 108.136.0.0/14 reject;
