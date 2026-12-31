@@ -105,6 +105,7 @@ route 103.15.143.0/24 reject;
 route 103.16.197.0/24 reject;
 route 103.16.77.0/24 reject;
 route 103.18.190.0/23 reject;
+route 103.186.105.0/24 reject;
 route 103.224.140.0/23 reject;
 route 103.228.80.0/23 reject;
 route 103.231.198.0/23 reject;
